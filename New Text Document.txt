@@ -1,0 +1,1 @@
+pytest -v -s --browser "headless" --html="D:\software Testing\Cred Automation testing 2025\05_Pytest_Framework\Html_Reports\My_TestReport3_31-Jan-2026.html"

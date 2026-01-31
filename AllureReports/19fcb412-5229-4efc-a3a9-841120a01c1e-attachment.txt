@@ -1,0 +1,4 @@
+WARNING  selenium.webdriver.common.selenium_manager:selenium_manager.py:151 The chromedriver version (143.0.7499.192) detected in PATH at C:\Users\hp\AppData\Local\Programs\Python\Python314\Scripts\chromedriver.exe might not be compatible with the detected chrome version (144.0.7559.110); currently, chromedriver 144.0.7559.109 is recommended for chrome 144.*, so it is advised to delete the driver in PATH and retry
+INFO     root:test_Credkart_user_profile_001.py:32 Main Application URL-> https://automation.credence.in/ is launched
+INFO     root:test_Credkart_user_profile_001.py:34 Successfully launched main application URL-> https://automation.credence.in/
+INFO     root:test_Credkart_user_profile_001.py:36 Taking Screenshot after successfully landing on page-> CredKart

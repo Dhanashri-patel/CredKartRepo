@@ -104,7 +104,7 @@ class Test_User_Profile:
         if self.registerpage.verify_menu_button_visibility() == "pass":
             self.log.info(f"Registration Successful and taking screenshot.......")
             self.driver.save_screenshot(f".\\Screenshots\\USer_Registration_Successful_{fake_email_id}.png")
-            allure.attach.file(f"\\Screenshots\\USer_Registration_Successful_{fake_email_id}.png",attachment_type=allure.attachment_type.PNG)
+            allure.attach.file(f".\\Screenshots\\USer_Registration_Successful_{fake_email_id}.png",attachment_type=allure.attachment_type.PNG)
             self.registerpage.click_menu_button()
             self.log.info(f"Clicked on menu button after successful registration .......")
             self.registerpage.click_logout_button()
@@ -112,7 +112,7 @@ class Test_User_Profile:
         else:
             self.log.info(f"Registration Failed and taking screenshot.......")
             self.driver.save_screenshot(f".\\Screenshots\\USer_Registration_Failed_{fake_email_id}.png")
-            allure.attach.file(f"\\Screenshots\\USer_Registration_Failed_{fake_email_id}.png",attachment_type=allure.attachment_type.PNG)
+            allure.attach.file(f".\\Screenshots\\USer_Registration_Failed_{fake_email_id}.png",attachment_type=allure.attachment_type.PNG)
             assert False, "User Registration Failed"
 
 

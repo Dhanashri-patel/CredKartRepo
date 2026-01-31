@@ -9,6 +9,7 @@ class User_Registeration_Class(Login_Page_Class):
     confirm_password_id = "//input[@id='password-confirm']"
 
     def Enter_user_name(self, name):
+        self.driver.implicitly_wait(3)
         self.driver.find_element(By.XPATH, self.user_name).send_keys(name)
 
     def Enter_confirm_password(self, password):

@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"This test case verifies CredKart user login","9903","CredKart User Login Verification","testCases","2026-01-30","passed","2026-01-30","Test_User_Profile","CredKart Automation Test Project","",""
+"This test case verifies CredKart user login with ddt","26571","CredKart User Login Verification using DDT","testCases","2026-01-30","passed","2026-01-30","Test_CredKart_using_DDT","CredKart Automation Test Project","",""
+"This test case verifies CredKart url","4693","CredKart URL Verification","testCases","2026-01-31","passed","2026-01-31","Test_User_Profile","CredKart Automation Test Project","",""
+"This test case verifies CredKart user registration","12849","CredKart User Registration Verification","testCases","2026-01-30","passed","2026-01-30","Test_User_Profile","CredKart Automation Test Project","",""
